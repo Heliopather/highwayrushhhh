@@ -1,0 +1,3 @@
+﻿  highwayrushhhh.cpp
+C:\Users\User\Desktop\Fast Nuces\highwayrushhhh\highwayrushhhh\highwayrushhhh.cpp(1054,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  highwayrushhhh.vcxproj -> C:\Users\User\Desktop\Fast Nuces\highwayrushhhh\x64\Debug\highwayrushhhh.exe

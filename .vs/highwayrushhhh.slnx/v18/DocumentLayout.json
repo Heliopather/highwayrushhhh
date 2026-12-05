@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Fast Nuces\\highwayrushhhh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5892FBBB-DD45-40AC-B964-FAFCC9EEFBD1}|highwayrushhhh\\highwayrushhhh.vcxproj|C:\\Users\\User\\Desktop\\Fast Nuces\\highwayrushhhh\\highwayrushhhh\\highwayrushhhh.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5892FBBB-DD45-40AC-B964-FAFCC9EEFBD1}|highwayrushhhh\\highwayrushhhh.vcxproj|solutionrelative:highwayrushhhh\\highwayrushhhh.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5892FBBB-DD45-40AC-B964-FAFCC9EEFBD1}|highwayrushhhh\\highwayrushhhh.vcxproj|C:\\Users\\User\\Desktop\\myconsole.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "myconsole.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\myconsole.cpp",
+              "RelativeDocumentMoniker": "..\\..\\myconsole.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\myconsole.cpp",
+              "RelativeToolTip": "..\\..\\myconsole.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAEQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-05T10:37:04.437Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "highwayrushhhh.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Fast Nuces\\highwayrushhhh\\highwayrushhhh\\highwayrushhhh.cpp",
+              "RelativeDocumentMoniker": "highwayrushhhh\\highwayrushhhh.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Fast Nuces\\highwayrushhhh\\highwayrushhhh\\highwayrushhhh.cpp",
+              "RelativeToolTip": "highwayrushhhh\\highwayrushhhh.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-20T07:10:20.657Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
